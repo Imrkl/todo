@@ -1,0 +1,23 @@
+{
+    "notes": "Notes",
+    "allNotes": "All Notes",
+    "noNotes": "No Notes",
+    "addNote": "Add Note",
+    "grid": "Grid",
+    "list": "List",
+    "edit": "Edit",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "add": "Add",
+    "note": "Note",
+    "editNote": "Edit Note",
+    "added": "added",
+    "changed": "changed",
+    "minLength": "Minimum length is 2 characters",
+    "note successfully":"Note successfully",
+    "title":"Title",
+    "text":"Text",
+    "aSure": "Are you sure you want to delete?",
+    "search": "Search...",
+    "stop":"Stop"
+}
